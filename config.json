@@ -2,8 +2,7 @@
   "detector": "venue_date",
   "movie": "Avengers: Doomsday",
   "requested_date": "20261226",
-  "venue_code": "INPR",
-  "venue_label": "INOX: LUXE Phoenix Market City, Velachery",
+  "venue_code": "INTO",
+  "venue_label": "INOX: The Marina Mall, OMR",
   "url_template": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/{date}"
 }
-
